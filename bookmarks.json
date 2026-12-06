@@ -1,0 +1,633 @@
+{
+  "schema": "bookmark-organizer/ai-index-v1",
+  "count": 57,
+  "bookmarks": [
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "Google",
+      "url": "https://www.google.com/",
+      "domain": "www.google.com",
+      "zone": "public"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "B站",
+      "url": "https://www.bilibili.com/",
+      "domain": "www.bilibili.com",
+      "zone": "public"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "Selfhost Agents",
+      "url": "https://test-selfhost.techgp.cn/agents/",
+      "domain": "test-selfhost.techgp.cn",
+      "zone": "intranet"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "运维平台",
+      "url": "http://prod-web.jifu.ytx.com/opsmanage-front/#/home/index",
+      "domain": "prod-web.jifu.ytx.com",
+      "zone": "intranet"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "AI密钥分配",
+      "url": "https://ai-allocate.techgp.cn/downstream-keys",
+      "domain": "ai-allocate.techgp.cn",
+      "zone": "intranet"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "GitLab (yintech)",
+      "url": "http://gitlab.yintech.net/xxkj",
+      "domain": "gitlab.yintech.net",
+      "zone": "intranet"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "GitLab (jifuinfo)",
+      "url": "https://gitlab.jifuinfo.com/jfy/xxkj/",
+      "domain": "gitlab.jifuinfo.com",
+      "zone": "intranet"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "nine-kit",
+      "url": "http://gitlab.yintech.net/xxkj/jffe/tech/nine-kit/",
+      "domain": "gitlab.yintech.net",
+      "zone": "intranet"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "Ferry 工单",
+      "url": "https://tcops.techgp.cn/#/process/upcoming",
+      "domain": "tcops.techgp.cn",
+      "zone": "intranet"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "智码 Issues",
+      "url": "https://code.techgp.cn/jffe/issues",
+      "domain": "code.techgp.cn",
+      "zone": "intranet"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "图片上传平台",
+      "url": "https://jffe.techgp.cn/upload/",
+      "domain": "jffe.techgp.cn",
+      "zone": "intranet"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "JumpServer 堡垒机",
+      "url": "https://jumpserver.techgp.cn/ui/#/workbench/home",
+      "domain": "jumpserver.techgp.cn",
+      "zone": "intranet"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "Verdaccio 私有源",
+      "url": "https://jffe.techgp.cn/verdaccio/",
+      "domain": "jffe.techgp.cn",
+      "zone": "intranet"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "阿里云日志 SLS",
+      "url": "https://sls.console.aliyun.com/lognext/project/k8s-log-c420e574764844d3aaf998168f54ec423/logsearch/gateway?slsRegion=cn-shanghai",
+      "domain": "sls.console.aliyun.com",
+      "zone": "public"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "eHR 直接下属",
+      "url": "https://ehr.yintech.net/homepagepro/myTeam/teamMember/teamMemberDirect",
+      "domain": "ehr.yintech.net",
+      "zone": "intranet"
+    },
+    {
+      "folder": "常用内网",
+      "folder_path": [
+        "Bookmarks Bar",
+        "常用内网"
+      ],
+      "title": "砸蛋活动(测试)",
+      "url": "https://test-jsapp.jinyi999.cn/jsapp/rjhy/libra/index.html#/microApp/activity/eggSmashingLottery",
+      "domain": "test-jsapp.jinyi999.cn",
+      "zone": "intranet"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "RESIP 住宅IP",
+      "url": "https://resip.net/",
+      "domain": "resip.net",
+      "zone": "public"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "EqualDCDN",
+      "url": "https://ipequal.com/use/dashboard",
+      "domain": "ipequal.com",
+      "zone": "public"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "干杯Cloud",
+      "url": "https://usvps24.com/dashboard",
+      "domain": "usvps24.com",
+      "zone": "public"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "ping0 风控检测",
+      "url": "https://ping0.cc/env",
+      "domain": "ping0.cc",
+      "zone": "public"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "MeowVPS 检测",
+      "url": "https://meowvps.com/tools/ip-check/",
+      "domain": "meowvps.com",
+      "zone": "public"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "AaITR 住宅VPS",
+      "url": "https://www.aaitr.com/store/rbn",
+      "domain": "www.aaitr.com",
+      "zone": "public"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "AgentRoute 分流",
+      "url": "https://github.com/ryuu-restart/agent-route",
+      "domain": "github.com",
+      "zone": "public"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "小小东 VPS 蓝图",
+      "url": "https://github.com/nevertoday/xiaoxiaodong-vps",
+      "domain": "github.com",
+      "zone": "public"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "家宽IP评测指南",
+      "url": "https://www.nodeseek.com/post-1105829-1",
+      "domain": "www.nodeseek.com",
+      "zone": "public"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "Google 改区表单",
+      "url": "https://policies.google.com/country-association-form",
+      "domain": "policies.google.com",
+      "zone": "public"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "VPS Picks 推荐",
+      "url": "https://vps.appsail.dev/?tier=%E6%9C%80%E4%BD%8E%E9%85%8D%C2%AEion%3D%E7%BE%8E%E5%9B%BD&nip=%E4%BD%8F%E5%AE%85%2C%E5%8F%8CISP",
+      "domain": "vps.appsail.dev",
+      "zone": "public"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "TVBox 官网",
+      "url": "https://tvbox.clbug.com/",
+      "domain": "tvbox.clbug.com",
+      "zone": "public"
+    },
+    {
+      "folder": "海外订阅",
+      "folder_path": [
+        "Bookmarks Bar",
+        "海外订阅"
+      ],
+      "title": "RedPocket 美国卡",
+      "url": "https://x.com/niaoshu/status/2115385711448997902",
+      "domain": "x.com",
+      "zone": "public"
+    },
+    {
+      "folder": "海外订阅",
+      "folder_path": [
+        "Bookmarks Bar",
+        "海外订阅"
+      ],
+      "title": "新加坡漫游 eSIM",
+      "url": "https://x.com/jaylenngx/status/2108041096437592531",
+      "domain": "x.com",
+      "zone": "public"
+    },
+    {
+      "folder": "海外订阅",
+      "folder_path": [
+        "Bookmarks Bar",
+        "海外订阅"
+      ],
+      "title": "Claude 防封(11月)",
+      "url": "https://x.com/suyuan1711/status/2120856418131820670",
+      "domain": "x.com",
+      "zone": "public"
+    },
+    {
+      "folder": "海外订阅",
+      "folder_path": [
+        "Bookmarks Bar",
+        "海外订阅"
+      ],
+      "title": "Claude Pro 性价比",
+      "url": "https://x.com/xuxingai/status/2117809198637744395",
+      "domain": "x.com",
+      "zone": "public"
+    },
+    {
+      "folder": "海外订阅",
+      "folder_path": [
+        "Bookmarks Bar",
+        "海外订阅"
+      ],
+      "title": "Claude 注册与KYC",
+      "url": "https://x.com/gengdaJ/status/2108363527971041650",
+      "domain": "x.com",
+      "zone": "public"
+    },
+    {
+      "folder": "海外订阅",
+      "folder_path": [
+        "Bookmarks Bar",
+        "海外订阅"
+      ],
+      "title": "Claude 订阅方案",
+      "url": "https://x.com/wquguru/status/2106041666922783181",
+      "domain": "x.com",
+      "zone": "public"
+    },
+    {
+      "folder": "海外订阅",
+      "folder_path": [
+        "Bookmarks Bar",
+        "海外订阅"
+      ],
+      "title": "自建VPS用Claude",
+      "url": "https://x.com/WhaleDolphin4/status/2111756191592300753",
+      "domain": "x.com",
+      "zone": "public"
+    },
+    {
+      "folder": "海外订阅",
+      "folder_path": [
+        "Bookmarks Bar",
+        "海外订阅"
+      ],
+      "title": "美卡/美股注册",
+      "url": "https://x.com/astragalus999/status/2059626467072577599",
+      "domain": "x.com",
+      "zone": "public"
+    },
+    {
+      "folder": "海外订阅",
+      "folder_path": [
+        "Bookmarks Bar",
+        "海外订阅"
+      ],
+      "title": "Google One 优惠",
+      "url": "https://github.com/Dgkncn/g1-acq-plus",
+      "domain": "github.com",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "黑五优惠总表",
+      "url": "https://xiaohu.ai/article/black-friday-2026/",
+      "domain": "xiaohu.ai",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "飞书 · 智能体CC",
+      "url": "https://vcnuqm4lv2uh.feishu.cn/wiki/IxiYwgyr1iC1LyknP9ycgtNUn7c",
+      "domain": "vcnuqm4lv2uh.feishu.cn",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "飞书 · 启源知识库",
+      "url": "https://vcnuqm4lv2uh.feishu.cn/wiki/GWkWwUkcIikN8EkJyTpcdfR8ncc",
+      "domain": "vcnuqm4lv2uh.feishu.cn",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "飞书 · AI待办",
+      "url": "https://vcnuqm4lv2uh.feishu.cn/base/KzorbPj74a5dE0sEdRrcy3ZBnhd?table=blkjOrTeVczAmAT9",
+      "domain": "vcnuqm4lv2uh.feishu.cn",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "飞书 · 云文档",
+      "url": "https://jcnmahkn7bz6.feishu.cn/wiki/",
+      "domain": "jcnmahkn7bz6.feishu.cn",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "sssaicode 中转",
+      "url": "https://www.sssaicode.com/pricing",
+      "domain": "www.sssaicode.com",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "堂云AI 成品号",
+      "url": "https://tangyun.ai/",
+      "domain": "tangyun.ai",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "GetCheapAI 比价",
+      "url": "https://www.getcheapai.com/zh-cn",
+      "domain": "www.getcheapai.com",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "HelpAIO 中转监控",
+      "url": "https://www.helpaio.com/transit/availability",
+      "domain": "www.helpaio.com",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "relayAPI 评测",
+      "url": "https://github.com/zzsting88/relayAPI",
+      "domain": "github.com",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "safe-claude 指南",
+      "url": "https://github.com/sakurs2/safe-claude",
+      "domain": "github.com",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "claude-code-fanyi",
+      "url": "https://github.com/JrCx7scC/claude-code-fanyi",
+      "domain": "github.com",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "飞书桥接 Coding",
+      "url": "https://github.com/zarazhangrui/lark-coding-agent-bridge",
+      "domain": "github.com",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "Ferry 开源工单",
+      "url": "https://github.com/lanyulei/ferry",
+      "domain": "github.com",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "Claude 接三方API",
+      "url": "https://sspai.com/post/109598",
+      "domain": "sspai.com",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "DeepSeek Harness",
+      "url": "https://time.geekbang.org/column/intro/101182701?tab=intro",
+      "domain": "time.geekbang.org",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "Agent 知识库专辑",
+      "url": "https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYzNzI2MTI2Nw%3D%3D&action=getalbum&album_id=4306749160512208899&from_itemidx=1&from_msgid=2247487228#wechat_redirect",
+      "domain": "mp.weixin.qq.com",
+      "zone": "public"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "CCF 数据与AI治理",
+      "url": "https://www.ccf.org.cn/Media_list/YEF/2023-05-06/791221.shtml",
+      "domain": "www.ccf.org.cn",
+      "zone": "public"
+    },
+    {
+      "folder": "本地开发",
+      "folder_path": [
+        "Bookmarks Bar",
+        "本地开发"
+      ],
+      "title": "个人账单 :5173",
+      "url": "http://127.0.0.1:5173/",
+      "domain": "127.0.0.1",
+      "zone": "localhost"
+    },
+    {
+      "folder": "本地开发",
+      "folder_path": [
+        "Bookmarks Bar",
+        "本地开发"
+      ],
+      "title": "主题编辑器 :5173",
+      "url": "http://localhost:5173/",
+      "domain": "localhost",
+      "zone": "localhost"
+    }
+  ]
+}

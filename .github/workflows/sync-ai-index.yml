@@ -1,0 +1,61 @@
+name: Sync AI Bookmark Index
+on:
+  push:
+    branches: [main]
+    paths: ['bookmarks.xbel']
+permissions:
+  contents: write
+jobs:
+  build-index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate BOOKMARKS.md & bookmarks.json
+        run: |
+          python3 - << 'PY'
+          import json
+          import xml.etree.ElementTree as ET
+          from datetime import datetime, timezone
+          from urllib.parse import urlparse
+
+          tree = ET.parse("bookmarks.xbel")
+          records = []
+          def walk(elem, fp):
+              for ch in elem:
+                  if ch.tag == "folder":
+                      t = (ch.findtext("title") or "Untitled").strip()
+                      walk(ch, [*fp, t])
+                  elif ch.tag == "bookmark":
+                      href = (ch.attrib.get("href") or "").strip()
+                      title = (ch.findtext("title") or href).strip()
+                      disp = [p for p in fp if p not in ("Bookmarks Bar", "Other Bookmarks", "Mobile Bookmarks")]
+                      records.append({
+                          "folder": " / ".join(disp) if disp else "根目录",
+                          "folder_path": fp,
+                          "title": title,
+                          "url": href,
+                          "domain": (urlparse(href).hostname or "").lower(),
+                      })
+          walk(tree.getroot(), [])
+          grouped = {}
+          for r in records:
+              grouped.setdefault(r["folder"], []).append(r)
+          ts = datetime.now(tz=timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+          md = ["# Personal Bookmarks Index (AI-Friendly)", "", f"> Total: **{len(records)}** bookmarks | Updated: {ts} | Source: `bookmarks.xbel`", ""]
+          for f, items in grouped.items():
+              md += [f"## {f} ({len(items)})", "", "| Title | URL |", "| --- | --- |"]
+              for it in items:
+                  md.append(f"| {it['title'].replace('|', '\\\\|')} | {it['url']} |")
+              md.append("")
+          open("BOOKMARKS.md", "w", encoding="utf-8").write("\n".join(md))
+          open("bookmarks.json", "w", encoding="utf-8").write(json.dumps({"count": len(records), "bookmarks": records}, ensure_ascii=False, indent=2) + "\n")
+          PY
+      - name: Commit updated index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add BOOKMARKS.md bookmarks.json
+          git diff --cached --quiet || (git commit -m "chore(ci): update AI bookmark index" && git push)
