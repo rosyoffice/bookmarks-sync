@@ -1,15 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4: for Floccus bookmark sync browser extension -->
+<!--- highestId :76: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
+  <folder id="2">
+    <title>常用内网</title>
+    <bookmark href="https://www.google.com/" id="3">
+      <title>Google</title>
+    </bookmark>
+    <bookmark href="https://www.bilibili.com/" id="4">
+      <title>B站</title>
+    </bookmark>
+    <bookmark href="https://test-selfhost.techgp.cn/agents/" id="5">
+      <title>Selfhost Agents</title>
+    </bookmark>
+    <bookmark href="http://prod-web.jifu.ytx.com/opsmanage-front/#/home/index" id="6">
+      <title>运维平台</title>
+    </bookmark>
+    <bookmark href="https://ai-allocate.techgp.cn/downstream-keys" id="7">
+      <title>AI密钥分配</title>
+    </bookmark>
+    <bookmark href="http://gitlab.yintech.net/xxkj" id="8">
+      <title>GitLab (yintech)</title>
+    </bookmark>
+    <bookmark href="https://gitlab.jifuinfo.com/jfy/xxkj/" id="9">
+      <title>GitLab (jifuinfo)</title>
+    </bookmark>
+    <bookmark href="http://gitlab.yintech.net/xxkj/jffe/tech/nine-kit/" id="10">
+      <title>nine-kit</title>
+    </bookmark>
+    <bookmark href="https://tcops.techgp.cn/#/process/upcoming" id="11">
+      <title>Ferry 工单</title>
+    </bookmark>
+    <bookmark href="https://code.techgp.cn/jffe/issues" id="12">
+      <title>智码 Issues</title>
+    </bookmark>
+    <bookmark href="https://jffe.techgp.cn/upload/" id="13">
+      <title>图片上传平台</title>
+    </bookmark>
+    <bookmark href="https://jumpserver.techgp.cn/ui/#/workbench/home" id="14">
+      <title>JumpServer 堡垒机</title>
+    </bookmark>
+    <bookmark href="https://jffe.techgp.cn/verdaccio/" id="15">
+      <title>Verdaccio 私有源</title>
+    </bookmark>
+    <bookmark href="https://sls.console.aliyun.com/lognext/project/k8s-log-c420e574764844d3aaf998168f54ec423/logsearch/gateway?slsRegion=cn-shanghai" id="16">
+      <title>阿里云日志 SLS</title>
+    </bookmark>
+    <bookmark href="https://ehr.yintech.net/homepagepro/myTeam/teamMember/teamMemberDirect" id="17">
+      <title>eHR 直接下属</title>
+    </bookmark>
+    <bookmark href="https://test-jsapp.jinyi999.cn/jsapp/rjhy/libra/index.html#/microApp/activity/eggSmashingLottery" id="18">
+      <title>砸蛋活动(测试)</title>
+    </bookmark>
+  </folder>
   <folder id="19">
     <title>网络VPS</title>
-    <bookmark href="https://resip.net/" id="20">
-      <title>RESIP 住宅IP</title>
-    </bookmark>
     <bookmark href="https://ipequal.com/use/dashboard" id="21">
       <title>EqualDCDN</title>
     </bookmark>
@@ -179,15 +227,15 @@
       <title>主题编辑器 :5173</title>
     </bookmark>
   </folder>
-  <folder id="2">
+  <folder id="73">
     <title>Google 相关</title>
-    <bookmark href="https://console.cloud.google.com/billing/014C04-62B896-549328/credits/all?organizationId=0" id="3">
+    <bookmark href="https://console.cloud.google.com/billing/014C04-62B896-549328/credits/all?organizationId=0" id="74">
       <title>Credits – Billing – No organization – Google Cloud console</title>
     </bookmark>
-    <bookmark href="https://me.developers.google.com/benefits" id="4">
+    <bookmark href="https://me.developers.google.com/benefits" id="75">
       <title>Benefits | Google Developer Program</title>
     </bookmark>
-    <bookmark href="https://aistudio.google.com/api-keys" id="1">
+    <bookmark href="https://aistudio.google.com/api-keys" id="76">
       <title>API keys | Google AI Studio</title>
     </bookmark>
   </folder>
