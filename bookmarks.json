@@ -782,16 +782,6 @@
         "Bookmarks Bar",
         "Google 相关"
       ],
-      "title": "Credits – Billing – No organization – Google Cloud console",
-      "url": "https://console.cloud.google.com/billing/014C04-62B896-549328/credits/all?organizationId=0",
-      "domain": "console.cloud.google.com"
-    },
-    {
-      "folder": "Google 相关",
-      "folder_path": [
-        "Bookmarks Bar",
-        "Google 相关"
-      ],
       "title": "Benefits | Google Developer Program",
       "url": "https://me.developers.google.com/benefits",
       "domain": "me.developers.google.com"
@@ -805,6 +795,16 @@
       "title": "API keys | Google AI Studio",
       "url": "https://aistudio.google.com/api-keys",
       "domain": "aistudio.google.com"
+    },
+    {
+      "folder": "Google 相关",
+      "folder_path": [
+        "Bookmarks Bar",
+        "Google 相关"
+      ],
+      "title": "Credits – Billing – No organization – Google Cloud console",
+      "url": "https://console.cloud.google.com/billing/014C04-62B896-549328/credits/all?organizationId=0",
+      "domain": "console.cloud.google.com"
     }
   ]
 }
