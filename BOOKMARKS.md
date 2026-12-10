@@ -1,6 +1,6 @@
 # Personal Bookmarks Index (AI-Friendly)
 
-> Total: **62** bookmarks | Updated: 2026-12-10 01:18 UTC | Source: `bookmarks.xbel`
+> Total: **63** bookmarks | Updated: 2026-12-10 16:22 UTC | Source: `bookmarks.xbel`
 
 ## 常用内网 (16)
 
@@ -88,3 +88,9 @@
 | --- | --- |
 | 个人账单 :5173 | http://127.0.0.1:5173/ |
 | 主题编辑器 :5173 | http://localhost:5173/ |
+
+## 根目录 (1)
+
+| Title | URL |
+| --- | --- |
+| API keys \\| Google AI Studio | https://aistudio.google.com/api-keys |

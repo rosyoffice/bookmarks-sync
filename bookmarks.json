@@ -1,5 +1,5 @@
 {
-  "count": 62,
+  "count": 63,
   "bookmarks": [
     {
       "folder": "常用内网",
@@ -620,6 +620,15 @@
       "title": "主题编辑器 :5173",
       "url": "http://localhost:5173/",
       "domain": "localhost"
+    },
+    {
+      "folder": "根目录",
+      "folder_path": [
+        "Bookmarks Bar"
+      ],
+      "title": "API keys | Google AI Studio",
+      "url": "https://aistudio.google.com/api-keys",
+      "domain": "aistudio.google.com"
     }
   ]
 }
