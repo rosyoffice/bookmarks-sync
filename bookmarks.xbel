@@ -58,6 +58,30 @@
     <bookmark href="http://100.90.254.107:9090/ui" id="-6227331482691398">
       <title>OpenWrt Zashboard 远程 (Tailscale)</title>
     </bookmark>
+    <bookmark href="https://console.qiyuan.dev/" id="65">
+      <title>Quick APP 工作台 (console)</title>
+    </bookmark>
+    <bookmark href="https://apps.qiyuan.dev/" id="66">
+      <title>Quick APP 活动托管 (apps)</title>
+    </bookmark>
+    <bookmark href="https://status.qiyuan.dev/" id="67">
+      <title>VPS 存活监控 Uptime Kuma</title>
+    </bookmark>
+    <bookmark href="https://monitor.qiyuan.dev/" id="68">
+      <title>VPS 性能监控 Beszel</title>
+    </bookmark>
+    <bookmark href="https://logs.qiyuan.dev/" id="69">
+      <title>VPS 容器日志 Dozzle</title>
+    </bookmark>
+    <bookmark href="https://supabase.qiyuan.dev/" id="70">
+      <title>VPS Supabase API (qiyuan)</title>
+    </bookmark>
+    <bookmark href="https://apis.qiyuan.dev/" id="71">
+      <title>VPS API 网关别名 (apis)</title>
+    </bookmark>
+    <bookmark href="https://qiyuan.dev/" id="72">
+      <title>Qiyuan 静态门户 (Vercel)</title>
+    </bookmark>
   </folder>
   <folder id="32">
     <title>海外订阅</title>
