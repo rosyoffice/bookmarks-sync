@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :76: for Floccus bookmark sync browser extension -->
+<!--- highestId :87: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
@@ -56,6 +56,63 @@
       <title>砸蛋活动(测试)</title>
     </bookmark>
   </folder>
+  <folder id="77">
+    <title>自建项目</title>
+    <folder id="78">
+      <title>Quick APP</title>
+      <bookmark href="https://console.qiyuan.dev/" id="65">
+        <title>Quick APP 工作台 (Studio)</title>
+      </bookmark>
+      <bookmark href="https://apps.qiyuan.dev/" id="66">
+        <title>Quick APP 活动托管 (apps)</title>
+      </bookmark>
+    </folder>
+    <folder id="79">
+      <title>VPS 运维底座</title>
+      <bookmark href="https://status.qiyuan.dev/" id="67">
+        <title>VPS 存活监控 (Uptime Kuma)</title>
+      </bookmark>
+      <bookmark href="https://monitor.qiyuan.dev/" id="68">
+        <title>VPS 性能监控 (Beszel)</title>
+      </bookmark>
+      <bookmark href="https://logs.qiyuan.dev/" id="69">
+        <title>VPS 容器日志 (Dozzle)</title>
+      </bookmark>
+      <bookmark href="https://supabase.qiyuan.dev/" id="70">
+        <title>VPS Supabase 网关 (supabase)</title>
+      </bookmark>
+      <bookmark href="https://apis.qiyuan.dev/" id="71">
+        <title>VPS API 网关别名 (apis)</title>
+      </bookmark>
+      <bookmark href="https://hpanel.hostinger.com/" id="80">
+        <title>Hostinger VPS 控制台 (hPanel)</title>
+      </bookmark>
+      <bookmark href="https://github.com/rosyoffice/selfhost-infra" id="81">
+        <title>GitHub · selfhost-infra</title>
+      </bookmark>
+    </folder>
+    <folder id="82">
+      <title>Qiyuan 门户与域名</title>
+      <bookmark href="https://www.qiyuan.dev/" id="83">
+        <title>Qiyuan 官网门户 (www)</title>
+      </bookmark>
+      <bookmark href="https://qiyuan.dev/" id="72">
+        <title>Qiyuan 根域名 (qiyuan.dev)</title>
+      </bookmark>
+      <bookmark href="https://porkbun.com/account/domainsSpeedy" id="84">
+        <title>Porkbun 域名 DNS (qiyuan.dev)</title>
+      </bookmark>
+      <bookmark href="https://vercel.com/jfzt/qiyuan-web" id="85">
+        <title>Vercel 控制台 (qiyuan-web)</title>
+      </bookmark>
+      <bookmark href="https://github.com/rosyoffice/qiyuan-web" id="86">
+        <title>GitHub · qiyuan-web</title>
+      </bookmark>
+      <bookmark href="https://github.com/rosyoffice/bookmarks-sync" id="87">
+        <title>GitHub · bookmarks-sync</title>
+      </bookmark>
+    </folder>
+  </folder>
   <folder id="19">
     <title>网络VPS</title>
     <bookmark href="https://ipequal.com/use/dashboard" id="21">
@@ -105,30 +162,6 @@
     </bookmark>
     <bookmark href="http://100.90.254.107:9090/ui" id="-6227331482691398">
       <title>OpenWrt Zashboard 远程 (Tailscale)</title>
-    </bookmark>
-    <bookmark href="https://console.qiyuan.dev/" id="65">
-      <title>Quick APP 工作台 (console)</title>
-    </bookmark>
-    <bookmark href="https://apps.qiyuan.dev/" id="66">
-      <title>Quick APP 活动托管 (apps)</title>
-    </bookmark>
-    <bookmark href="https://status.qiyuan.dev/" id="67">
-      <title>VPS 存活监控 Uptime Kuma</title>
-    </bookmark>
-    <bookmark href="https://monitor.qiyuan.dev/" id="68">
-      <title>VPS 性能监控 Beszel</title>
-    </bookmark>
-    <bookmark href="https://logs.qiyuan.dev/" id="69">
-      <title>VPS 容器日志 Dozzle</title>
-    </bookmark>
-    <bookmark href="https://supabase.qiyuan.dev/" id="70">
-      <title>VPS Supabase API (qiyuan)</title>
-    </bookmark>
-    <bookmark href="https://apis.qiyuan.dev/" id="71">
-      <title>VPS API 网关别名 (apis)</title>
-    </bookmark>
-    <bookmark href="https://qiyuan.dev/" id="72">
-      <title>Qiyuan 静态门户 (Vercel)</title>
     </bookmark>
   </folder>
   <folder id="32">
