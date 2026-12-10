@@ -1,5 +1,5 @@
 {
-  "count": 49,
+  "count": 57,
   "bookmarks": [
     {
       "folder": "网络VPS",
@@ -170,6 +170,86 @@
       "title": "OpenWrt Zashboard 远程 (Tailscale)",
       "url": "http://100.90.254.107:9090/ui",
       "domain": "100.90.254.107"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "Quick APP 工作台 (console)",
+      "url": "https://console.qiyuan.dev/",
+      "domain": "console.qiyuan.dev"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "Quick APP 活动托管 (apps)",
+      "url": "https://apps.qiyuan.dev/",
+      "domain": "apps.qiyuan.dev"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "VPS 存活监控 Uptime Kuma",
+      "url": "https://status.qiyuan.dev/",
+      "domain": "status.qiyuan.dev"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "VPS 性能监控 Beszel",
+      "url": "https://monitor.qiyuan.dev/",
+      "domain": "monitor.qiyuan.dev"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "VPS 容器日志 Dozzle",
+      "url": "https://logs.qiyuan.dev/",
+      "domain": "logs.qiyuan.dev"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "VPS Supabase API (qiyuan)",
+      "url": "https://supabase.qiyuan.dev/",
+      "domain": "supabase.qiyuan.dev"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "VPS API 网关别名 (apis)",
+      "url": "https://apis.qiyuan.dev/",
+      "domain": "apis.qiyuan.dev"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "Qiyuan 静态门户 (Vercel)",
+      "url": "https://qiyuan.dev/",
+      "domain": "qiyuan.dev"
     },
     {
       "folder": "海外订阅",

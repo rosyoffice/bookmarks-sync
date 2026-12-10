@@ -1,8 +1,8 @@
 # Personal Bookmarks Index (AI-Friendly)
 
-> Total: **49** bookmarks | Updated: 2026-12-10 16:22 UTC | Source: `bookmarks.xbel`
+> Total: **57** bookmarks | Updated: 2026-12-10 17:23 UTC | Source: `bookmarks.xbel`
 
-## 网络VPS (17)
+## 网络VPS (25)
 
 | Title | URL |
 | --- | --- |
@@ -23,6 +23,14 @@
 | OpenWrt Zashboard 分流面板 (LAN) | http://192.168.77.1:9090/ui |
 | OpenWrt LuCI 远程 (Tailscale) | http://100.90.254.107/cgi-bin/luci/ |
 | OpenWrt Zashboard 远程 (Tailscale) | http://100.90.254.107:9090/ui |
+| Quick APP 工作台 (console) | https://console.qiyuan.dev/ |
+| Quick APP 活动托管 (apps) | https://apps.qiyuan.dev/ |
+| VPS 存活监控 Uptime Kuma | https://status.qiyuan.dev/ |
+| VPS 性能监控 Beszel | https://monitor.qiyuan.dev/ |
+| VPS 容器日志 Dozzle | https://logs.qiyuan.dev/ |
+| VPS Supabase API (qiyuan) | https://supabase.qiyuan.dev/ |
+| VPS API 网关别名 (apis) | https://apis.qiyuan.dev/ |
+| Qiyuan 静态门户 (Vercel) | https://qiyuan.dev/ |
 
 ## 海外订阅 (9)
 
