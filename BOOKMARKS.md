@@ -1,6 +1,6 @@
 # Personal Bookmarks Index (AI-Friendly)
 
-> Total: **62** bookmarks | Updated: 2026-12-09 05:39 UTC | Source: `bookmarks.xbel`
+> Total: **62** bookmarks | Updated: 2026-12-10 01:18 UTC | Source: `bookmarks.xbel`
 
 ## 常用内网 (16)
 
