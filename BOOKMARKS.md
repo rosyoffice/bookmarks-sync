@@ -1,27 +1,6 @@
 # Personal Bookmarks Index (AI-Friendly)
 
-> Total: **63** bookmarks | Updated: 2026-12-10 16:22 UTC | Source: `bookmarks.xbel`
-
-## 常用内网 (16)
-
-| Title | URL |
-| --- | --- |
-| Google | https://www.google.com/ |
-| B站 | https://www.bilibili.com/ |
-| Selfhost Agents | https://test-selfhost.techgp.cn/agents/ |
-| 运维平台 | http://prod-web.jifu.ytx.com/opsmanage-front/#/home/index |
-| AI密钥分配 | https://ai-allocate.techgp.cn/downstream-keys |
-| GitLab (yintech) | http://gitlab.yintech.net/xxkj |
-| GitLab (jifuinfo) | https://gitlab.jifuinfo.com/jfy/xxkj/ |
-| nine-kit | http://gitlab.yintech.net/xxkj/jffe/tech/nine-kit/ |
-| Ferry 工单 | https://tcops.techgp.cn/#/process/upcoming |
-| 智码 Issues | https://code.techgp.cn/jffe/issues |
-| 图片上传平台 | https://jffe.techgp.cn/upload/ |
-| JumpServer 堡垒机 | https://jumpserver.techgp.cn/ui/#/workbench/home |
-| Verdaccio 私有源 | https://jffe.techgp.cn/verdaccio/ |
-| 阿里云日志 SLS | https://sls.console.aliyun.com/lognext/project/k8s-log-c420e574764844d3aaf998168f54ec423/logsearch/gateway?slsRegion=cn-shanghai |
-| eHR 直接下属 | https://ehr.yintech.net/homepagepro/myTeam/teamMember/teamMemberDirect |
-| 砸蛋活动(测试) | https://test-jsapp.jinyi999.cn/jsapp/rjhy/libra/index.html#/microApp/activity/eggSmashingLottery |
+> Total: **49** bookmarks | Updated: 2026-12-10 16:22 UTC | Source: `bookmarks.xbel`
 
 ## 网络VPS (17)
 
@@ -89,8 +68,10 @@
 | 个人账单 :5173 | http://127.0.0.1:5173/ |
 | 主题编辑器 :5173 | http://localhost:5173/ |
 
-## 根目录 (1)
+## Google 相关 (3)
 
 | Title | URL |
 | --- | --- |
+| Credits – Billing – No organization – Google Cloud console | https://console.cloud.google.com/billing/014C04-62B896-549328/credits/all?organizationId=0 |
+| Benefits \\| Google Developer Program | https://me.developers.google.com/benefits |
 | API keys \\| Google AI Studio | https://aistudio.google.com/api-keys |

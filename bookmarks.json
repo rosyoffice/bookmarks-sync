@@ -1,166 +1,6 @@
 {
-  "count": 63,
+  "count": 49,
   "bookmarks": [
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "Google",
-      "url": "https://www.google.com/",
-      "domain": "www.google.com"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "B站",
-      "url": "https://www.bilibili.com/",
-      "domain": "www.bilibili.com"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "Selfhost Agents",
-      "url": "https://test-selfhost.techgp.cn/agents/",
-      "domain": "test-selfhost.techgp.cn"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "运维平台",
-      "url": "http://prod-web.jifu.ytx.com/opsmanage-front/#/home/index",
-      "domain": "prod-web.jifu.ytx.com"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "AI密钥分配",
-      "url": "https://ai-allocate.techgp.cn/downstream-keys",
-      "domain": "ai-allocate.techgp.cn"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "GitLab (yintech)",
-      "url": "http://gitlab.yintech.net/xxkj",
-      "domain": "gitlab.yintech.net"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "GitLab (jifuinfo)",
-      "url": "https://gitlab.jifuinfo.com/jfy/xxkj/",
-      "domain": "gitlab.jifuinfo.com"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "nine-kit",
-      "url": "http://gitlab.yintech.net/xxkj/jffe/tech/nine-kit/",
-      "domain": "gitlab.yintech.net"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "Ferry 工单",
-      "url": "https://tcops.techgp.cn/#/process/upcoming",
-      "domain": "tcops.techgp.cn"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "智码 Issues",
-      "url": "https://code.techgp.cn/jffe/issues",
-      "domain": "code.techgp.cn"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "图片上传平台",
-      "url": "https://jffe.techgp.cn/upload/",
-      "domain": "jffe.techgp.cn"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "JumpServer 堡垒机",
-      "url": "https://jumpserver.techgp.cn/ui/#/workbench/home",
-      "domain": "jumpserver.techgp.cn"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "Verdaccio 私有源",
-      "url": "https://jffe.techgp.cn/verdaccio/",
-      "domain": "jffe.techgp.cn"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "阿里云日志 SLS",
-      "url": "https://sls.console.aliyun.com/lognext/project/k8s-log-c420e574764844d3aaf998168f54ec423/logsearch/gateway?slsRegion=cn-shanghai",
-      "domain": "sls.console.aliyun.com"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "eHR 直接下属",
-      "url": "https://ehr.yintech.net/homepagepro/myTeam/teamMember/teamMemberDirect",
-      "domain": "ehr.yintech.net"
-    },
-    {
-      "folder": "常用内网",
-      "folder_path": [
-        "Bookmarks Bar",
-        "常用内网"
-      ],
-      "title": "砸蛋活动(测试)",
-      "url": "https://test-jsapp.jinyi999.cn/jsapp/rjhy/libra/index.html#/microApp/activity/eggSmashingLottery",
-      "domain": "test-jsapp.jinyi999.cn"
-    },
     {
       "folder": "网络VPS",
       "folder_path": [
@@ -622,9 +462,30 @@
       "domain": "localhost"
     },
     {
-      "folder": "根目录",
+      "folder": "Google 相关",
       "folder_path": [
-        "Bookmarks Bar"
+        "Bookmarks Bar",
+        "Google 相关"
+      ],
+      "title": "Credits – Billing – No organization – Google Cloud console",
+      "url": "https://console.cloud.google.com/billing/014C04-62B896-549328/credits/all?organizationId=0",
+      "domain": "console.cloud.google.com"
+    },
+    {
+      "folder": "Google 相关",
+      "folder_path": [
+        "Bookmarks Bar",
+        "Google 相关"
+      ],
+      "title": "Benefits | Google Developer Program",
+      "url": "https://me.developers.google.com/benefits",
+      "domain": "me.developers.google.com"
+    },
+    {
+      "folder": "Google 相关",
+      "folder_path": [
+        "Bookmarks Bar",
+        "Google 相关"
       ],
       "title": "API keys | Google AI Studio",
       "url": "https://aistudio.google.com/api-keys",
