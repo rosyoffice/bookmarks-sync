@@ -1,6 +1,6 @@
 # Personal Bookmarks Index (AI-Friendly)
 
-> Total: **72** bookmarks | Updated: 2026-12-10 17:50 UTC | Source: `bookmarks.xbel`
+> Total: **79** bookmarks | Updated: 2026-12-10 18:06 UTC | Source: `bookmarks.xbel`
 
 ## 常用内网 (16)
 
@@ -23,7 +23,37 @@
 | eHR 直接下属 | https://ehr.yintech.net/homepagepro/myTeam/teamMember/teamMemberDirect |
 | 砸蛋活动(测试) | https://test-jsapp.jinyi999.cn/jsapp/rjhy/libra/index.html#/microApp/activity/eggSmashingLottery |
 
-## 网络VPS (24)
+## 自建项目 / Quick APP (2)
+
+| Title | URL |
+| --- | --- |
+| Quick APP 工作台 (Studio) | https://console.qiyuan.dev/ |
+| Quick APP 活动托管 (apps) | https://apps.qiyuan.dev/ |
+
+## 自建项目 / VPS 运维底座 (7)
+
+| Title | URL |
+| --- | --- |
+| VPS 存活监控 (Uptime Kuma) | https://status.qiyuan.dev/ |
+| VPS 性能监控 (Beszel) | https://monitor.qiyuan.dev/ |
+| VPS 容器日志 (Dozzle) | https://logs.qiyuan.dev/ |
+| VPS Supabase 网关 (supabase) | https://supabase.qiyuan.dev/ |
+| VPS API 网关别名 (apis) | https://apis.qiyuan.dev/ |
+| Hostinger VPS 控制台 (hPanel) | https://hpanel.hostinger.com/ |
+| GitHub · selfhost-infra | https://github.com/rosyoffice/selfhost-infra |
+
+## 自建项目 / Qiyuan 门户与域名 (6)
+
+| Title | URL |
+| --- | --- |
+| Qiyuan 官网门户 (www) | https://www.qiyuan.dev/ |
+| Qiyuan 根域名 (qiyuan.dev) | https://qiyuan.dev/ |
+| Porkbun 域名 DNS (qiyuan.dev) | https://porkbun.com/account/domainsSpeedy |
+| Vercel 控制台 (qiyuan-web) | https://vercel.com/jfzt/qiyuan-web |
+| GitHub · qiyuan-web | https://github.com/rosyoffice/qiyuan-web |
+| GitHub · bookmarks-sync | https://github.com/rosyoffice/bookmarks-sync |
+
+## 网络VPS (16)
 
 | Title | URL |
 | --- | --- |
@@ -43,14 +73,6 @@
 | OpenWrt Zashboard 分流面板 (LAN) | http://192.168.77.1:9090/ui |
 | OpenWrt LuCI 远程 (Tailscale) | http://100.90.254.107/cgi-bin/luci/ |
 | OpenWrt Zashboard 远程 (Tailscale) | http://100.90.254.107:9090/ui |
-| Quick APP 工作台 (console) | https://console.qiyuan.dev/ |
-| Quick APP 活动托管 (apps) | https://apps.qiyuan.dev/ |
-| VPS 存活监控 Uptime Kuma | https://status.qiyuan.dev/ |
-| VPS 性能监控 Beszel | https://monitor.qiyuan.dev/ |
-| VPS 容器日志 Dozzle | https://logs.qiyuan.dev/ |
-| VPS Supabase API (qiyuan) | https://supabase.qiyuan.dev/ |
-| VPS API 网关别名 (apis) | https://apis.qiyuan.dev/ |
-| Qiyuan 静态门户 (Vercel) | https://qiyuan.dev/ |
 
 ## 海外订阅 (9)
 
