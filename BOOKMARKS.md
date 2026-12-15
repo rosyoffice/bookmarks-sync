@@ -1,6 +1,6 @@
 # Personal Bookmarks Index (AI-Friendly)
 
-> Total: **79** bookmarks | Updated: 2026-12-10 19:58 UTC | Source: `bookmarks.xbel`
+> Total: **80** bookmarks | Updated: 2026-12-15 02:43 UTC | Source: `bookmarks.xbel`
 
 ## 常用内网 (16)
 
@@ -125,3 +125,9 @@
 | Benefits \\| Google Developer Program | https://me.developers.google.com/benefits |
 | API keys \\| Google AI Studio | https://aistudio.google.com/api-keys |
 | Credits – Billing – No organization – Google Cloud console | https://console.cloud.google.com/billing/014C04-62B896-549328/credits/all?organizationId=0 |
+
+## 根目录 (1)
+
+| Title | URL |
+| --- | --- |
+| ⁢﻿‍⁢⁢﻿​﻿‌‬⁡‌‌​﻿⁢‍‌‍‍​⁣‍​﻿⁤⁣​⁤‍​‬‬‍​​⁤‬⁤​​‬⁣​‌‌‍启源飞书多智能体 A2A 协同调用 Timeline 流程图 - Feishu Docs | https://vcnuqm4lv2uh.feishu.cn/wiki/DqnRwRTliiMDlsk7oe0cxOZdnCd |
