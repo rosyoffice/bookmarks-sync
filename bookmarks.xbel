@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :88: for Floccus bookmark sync browser extension -->
+<!--- highestId :89: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
@@ -274,6 +274,9 @@
   </folder>
   <bookmark href="https://vcnuqm4lv2uh.feishu.cn/wiki/DqnRwRTliiMDlsk7oe0cxOZdnCd" id="88">
     <title>⁢﻿‍⁢⁢﻿​﻿‌‬⁡‌‌​﻿⁢‍‌‍‍​⁣‍​﻿⁤⁣​⁤‍​‬‬‍​​⁤‬⁤​​‬⁣​‌‌‍启源飞书多智能体 A2A 协同调用 Timeline 流程图 - Feishu Docs</title>
+  </bookmark>
+  <bookmark href="https://vps.xbuding.com/" id="89">
+    <title>VPS 精选与高性价比云服务器聚合 · 600+ 款实时特惠 | XBuding</title>
   </bookmark>
 </folder>
 <folder id="64">
