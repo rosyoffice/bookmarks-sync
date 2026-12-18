@@ -1,6 +1,6 @@
 # Personal Bookmarks Index (AI-Friendly)
 
-> Total: **81** bookmarks | Updated: 2026-12-17 13:44 UTC | Source: `bookmarks.xbel`
+> Total: **86** bookmarks | Updated: 2026-12-18 07:59 UTC | Source: `bookmarks.xbel`
 
 ## 常用内网 (16)
 
@@ -53,7 +53,7 @@
 | GitHub · qiyuan-web | https://github.com/rosyoffice/qiyuan-web |
 | GitHub · bookmarks-sync | https://github.com/rosyoffice/bookmarks-sync |
 
-## 网络VPS (16)
+## 网络VPS (20)
 
 | Title | URL |
 | --- | --- |
@@ -68,11 +68,15 @@
 | Google 改区表单 | https://policies.google.com/country-association-form |
 | VPS Picks 推荐 | https://vps.appsail.dev/?tier=%E6%9C%80%E4%BD%8E%E9%85%8D%C2%AEion%3D%E7%BE%8E%E5%9B%BD&nip=%E4%BD%8F%E5%AE%85%2C%E5%8F%8CISP |
 | TVBox 官网 | https://tvbox.clbug.com/ |
-| Tailscale 控制台 (tcl-885719) | https://login.tailscale.com/admin/machines |
+| Tailscale 控制台 (四端全网) | https://login.tailscale.com/admin/machines |
 | OpenWrt LuCI 后台 (LAN) | http://192.168.77.1/cgi-bin/luci/ |
 | OpenWrt Zashboard 分流面板 (LAN) | http://192.168.77.1:9090/ui |
 | OpenWrt LuCI 远程 (Tailscale) | http://100.90.254.107/cgi-bin/luci/ |
 | OpenWrt Zashboard 远程 (Tailscale) | http://100.90.254.107:9090/ui |
+| Tailscale Auth Keys 密钥页 | https://login.tailscale.com/admin/settings/keys |
+| Mac 开发预览 :5173 (Tailscale) | http://100.77.255.111:5173/ |
+| Mac 本机 Zashboard 面板 | http://127.0.0.1:9090/ui/ |
+| DMIT 控制台 (LAX Pro) | https://www.dmit.io/clientarea.php?action=services |
 
 ## 海外订阅 (9)
 
@@ -88,7 +92,7 @@
 | 美卡/美股注册 | https://x.com/astragalus999/status/2059626467072577599 |
 | Google One 优惠 | https://github.com/Dgkncn/g1-acq-plus |
 
-## AI工具 (18)
+## AI工具 (19)
 
 | Title | URL |
 | --- | --- |
@@ -110,6 +114,7 @@
 | DeepSeek Harness | https://time.geekbang.org/column/intro/101182701?tab=intro |
 | Agent 知识库专辑 | https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYzNzI2MTI2Nw%3D%3D&action=getalbum&album_id=4306749160512208899&from_itemidx=1&from_msgid=2247487228#wechat_redirect |
 | CCF 数据与AI治理 | https://www.ccf.org.cn/Media_list/YEF/2023-05-06/791221.shtml |
+| Antigravity 远程控制 (Web) | https://antigravity.google.com/ |
 
 ## 本地开发 (2)
 

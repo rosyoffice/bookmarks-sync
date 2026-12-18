@@ -1,5 +1,5 @@
 {
-  "count": 81,
+  "count": 86,
   "bookmarks": [
     {
       "folder": "常用内网",
@@ -442,7 +442,7 @@
         "Bookmarks Bar",
         "网络VPS"
       ],
-      "title": "Tailscale 控制台 (tcl-885719)",
+      "title": "Tailscale 控制台 (四端全网)",
       "url": "https://login.tailscale.com/admin/machines",
       "domain": "login.tailscale.com"
     },
@@ -485,6 +485,46 @@
       "title": "OpenWrt Zashboard 远程 (Tailscale)",
       "url": "http://100.90.254.107:9090/ui",
       "domain": "100.90.254.107"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "Tailscale Auth Keys 密钥页",
+      "url": "https://login.tailscale.com/admin/settings/keys",
+      "domain": "login.tailscale.com"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "Mac 开发预览 :5173 (Tailscale)",
+      "url": "http://100.77.255.111:5173/",
+      "domain": "100.77.255.111"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "Mac 本机 Zashboard 面板",
+      "url": "http://127.0.0.1:9090/ui/",
+      "domain": "127.0.0.1"
+    },
+    {
+      "folder": "网络VPS",
+      "folder_path": [
+        "Bookmarks Bar",
+        "网络VPS"
+      ],
+      "title": "DMIT 控制台 (LAX Pro)",
+      "url": "https://www.dmit.io/clientarea.php?action=services",
+      "domain": "www.dmit.io"
     },
     {
       "folder": "海外订阅",
@@ -755,6 +795,16 @@
       "title": "CCF 数据与AI治理",
       "url": "https://www.ccf.org.cn/Media_list/YEF/2023-05-06/791221.shtml",
       "domain": "www.ccf.org.cn"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "Antigravity 远程控制 (Web)",
+      "url": "https://antigravity.google.com/",
+      "domain": "antigravity.google.com"
     },
     {
       "folder": "本地开发",
