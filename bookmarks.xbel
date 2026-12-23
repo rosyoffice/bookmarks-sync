@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :94: for Floccus bookmark sync browser extension -->
+<!--- highestId :95: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
@@ -264,6 +264,9 @@
     </bookmark>
     <bookmark href="https://antigravity.google.com/" id="94">
       <title>Antigravity 远程控制 (Web)</title>
+    </bookmark>
+    <bookmark href="https://deepcoldy.github.io/botmux/pitfalls" id="95">
+      <title>常见踩坑与规避 - botmux 文档</title>
     </bookmark>
   </folder>
   <folder id="61">
