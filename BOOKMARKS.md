@@ -1,6 +1,6 @@
 # Personal Bookmarks Index (AI-Friendly)
 
-> Total: **86** bookmarks | Updated: 2026-12-18 07:59 UTC | Source: `bookmarks.xbel`
+> Total: **87** bookmarks | Updated: 2026-12-23 16:09 UTC | Source: `bookmarks.xbel`
 
 ## 常用内网 (16)
 
@@ -92,7 +92,7 @@
 | 美卡/美股注册 | https://x.com/astragalus999/status/2059626467072577599 |
 | Google One 优惠 | https://github.com/Dgkncn/g1-acq-plus |
 
-## AI工具 (19)
+## AI工具 (20)
 
 | Title | URL |
 | --- | --- |
@@ -115,6 +115,7 @@
 | Agent 知识库专辑 | https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYzNzI2MTI2Nw%3D%3D&action=getalbum&album_id=4306749160512208899&from_itemidx=1&from_msgid=2247487228#wechat_redirect |
 | CCF 数据与AI治理 | https://www.ccf.org.cn/Media_list/YEF/2023-05-06/791221.shtml |
 | Antigravity 远程控制 (Web) | https://antigravity.google.com/ |
+| 常见踩坑与规避 - botmux 文档 | https://deepcoldy.github.io/botmux/pitfalls |
 
 ## 本地开发 (2)
 

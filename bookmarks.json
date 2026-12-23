@@ -1,5 +1,5 @@
 {
-  "count": 86,
+  "count": 87,
   "bookmarks": [
     {
       "folder": "常用内网",
@@ -805,6 +805,16 @@
       "title": "Antigravity 远程控制 (Web)",
       "url": "https://antigravity.google.com/",
       "domain": "antigravity.google.com"
+    },
+    {
+      "folder": "AI工具",
+      "folder_path": [
+        "Bookmarks Bar",
+        "AI工具"
+      ],
+      "title": "常见踩坑与规避 - botmux 文档",
+      "url": "https://deepcoldy.github.io/botmux/pitfalls",
+      "domain": "deepcoldy.github.io"
     },
     {
       "folder": "本地开发",
